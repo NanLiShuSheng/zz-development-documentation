@@ -58,3 +58,9 @@ zz-development-documentation/
 ## 搜索收录
 
 CC Switch 的在线 Skill 搜索使用 `skills.sh` 索引。新 GitHub 仓库不会仅凭创建仓库就自动进入公开搜索；发布后需要被 skills.sh 抓取或产生有效的安装记录。若暂时搜索不到，可以直接通过上面的仓库参数安装，或使用 `npx skills add` 完成首次安装。
+
+技能页面：
+
+```text
+https://skills.sh/nanlishusheng/zz-development-documentation
+```
